@@ -1,0 +1,108 @@
+{
+  "autores": [
+    {
+      "id": 1,
+      "nome": "Miguel de Cervantes",
+      "nacionalidade": "Espanhol",
+      "dataNascimento": "29/09/1547"
+    },
+    {
+      "id": 2,
+      "nome": "William Shakespeare",
+      "nacionalidade": "Inglês",
+      "dataNascimento": "26/04/1564"
+    },
+    {
+      "id": 3,
+      "nome": "Charles Dickens",
+      "nacionalidade": "Inglês",
+      "dataNascimento": "07/02/1812"
+    },
+    {
+      "id": 4,
+      "nome": "Leo Tolstoy",
+      "nacionalidade": "Russo",
+      "dataNascimento": "09/09/1828"
+    },
+    {
+      "id": 5,
+      "nome": "Jane Austen",
+      "nacionalidade": "Inglesa",
+      "dataNascimento": "16/12/1775"
+    }
+  ],
+  "livros": [
+    {
+      "id": 1,
+      "titulo": "Dom Quixote",
+      "anoPublicacao": 1605,
+      "genero": "Romance",
+      "autorId": 1
+    },
+    {
+      "id": 2,
+      "titulo": "Hamlet",
+      "anoPublicacao": 1564,
+      "genero": "Tragédia",
+      "autorId": 2
+    },
+    {
+      "id": 3,
+      "titulo": "David Copperfield",
+      "anoPublicacao": 1850,
+      "genero": "Romance",
+      "autorId": 3
+    },
+    {
+      "id": 4,
+      "titulo": "Guerra e Paz",
+      "anoPublicacao": 1869,
+      "genero": "Romance",
+      "autorId": 4
+    },
+    {
+      "id": 5,
+      "titulo": "Orgulho e Preconceito",
+      "anoPublicacao": 1813,
+      "genero": "Romance",
+      "autorId": 5
+    }
+  ],
+  "usuarios": [
+    {
+      "id": 1,
+      "id.livro": 605,
+      "nome": "Miguel de Cervantes",
+      "email": "miguel.cervantes@email.com",
+      "telefone": "11999990001"
+    },
+    {
+      "id": 2,
+      "id.livro": 564,
+      "nome": "William Shakespeare",
+      "email": "william.shakespeare@email.com",
+      "telefone": "11999990002"
+    },
+    {
+      "id": 3,
+      "id.livro": 850,
+      "nome": "Charles Dickens",
+      "email": "charles.dickens@email.com",
+      "telefone": "11999990003"
+    },
+    {
+      "id": 4,
+      "id.livro": 869,
+      "nome": "Leo Tolstoy",
+      "email": "leo.tolstoy@email.com",
+      "telefone": "11999990004"
+    },
+    {
+      "id": 5,
+      "id.livro": 813,
+      "nome": "Jane Austen",
+      "email": "jane.austen@email.com",
+      "telefone": "11999990005"
+    }
+  ]
+}
